@@ -73,9 +73,9 @@ public class GraveUtils {
         var config = ConfigManager.getConfig();
 
         if (config.placement.moveInsideBorder) {
-            blockPos = BlockPos.containing(Mth.clamp(blockPos.getX(), border.getMinX() + 1, border.getMaxX() - 1), Mth.clamp(blockPos.getY(), world.getMinY(), world.getMaxY()), Mth.clamp(blockPos.getZ(), border.getMinZ() + 1, border.getMaxZ() - 1));
+            blockPos = BlockPos.containing(Math.clamp(blockPos.getX(), border.getMinX() + 1, border.getMaxX() - 1), Math.clamp(blockPos.getY(), world.getMinY(), world.getMaxY()), Math.clamp(blockPos.getZ(), border.getMinZ() + 1, border.getMaxZ() - 1));
         } else {
-            blockPos = blockPos.atY(Mth.clamp(blockPos.getY(), world.getMinY(), world.getMaxY()));
+            blockPos = blockPos.atY(Math.clamp(blockPos.getY(), world.getMinY(), world.getMaxY()));
         }
         if (config.placement.generateOnGround) {
             while (world.getBlockState(blockPos).isAir() && world.getMinY() + 2 < blockPos.getY()) {
@@ -451,7 +451,7 @@ public class GraveUtils {
     public static void grandExperience(Player player, int experience) {
         player.increaseScore(experience);
         player.experienceProgress += (float)experience / (float)player.getXpNeededForNextLevel();
-        player.totalExperience = Mth.clamp(player.totalExperience + experience, 0, 2147483647);
+        player.totalExperience = Math.clamp(player.totalExperience + experience, 0, 2147483647);
 
         while(player.experienceProgress < 0.0F) {
             float f = player.experienceProgress * (float)player.getXpNeededForNextLevel();

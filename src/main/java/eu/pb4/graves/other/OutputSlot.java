@@ -9,7 +9,7 @@ public class OutputSlot extends Slot {
     private final boolean canTake;
 
     public OutputSlot(Container inventory, int index, int x, int y, boolean canTake) {
-        super(inventory, index, x, y);
+        super(inventory, index, x, y, Section.CONTAINER);
         this.canTake = canTake;
     }
 

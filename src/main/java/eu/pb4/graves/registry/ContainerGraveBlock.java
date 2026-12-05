@@ -145,7 +145,7 @@ public class ContainerGraveBlock extends VisualGraveBlock {
                     };
                     gui.setTitle(this.getName());
                     for (int i = 0; i < 9; i++) {
-                        gui.setSlot(i, new Slot(grave, i, 0, 0));
+                        gui.setSlot(i, new Slot(grave, i, 0, 0, Slot.Section.CONTAINER));
                     }
                     gui.open();
                     player.connection.send(new ClientboundSoundPacket(BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.BARREL_OPEN), SoundSource.BLOCKS,

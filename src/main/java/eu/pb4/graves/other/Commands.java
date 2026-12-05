@@ -1,7 +1,6 @@
 package eu.pb4.graves.other;
 
 
-import com.mojang.authlib.GameProfile;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import eu.pb4.graves.GenericModInfo;
@@ -106,7 +105,7 @@ public class Commands {
     }
 
     private static int reloadConfig(CommandContext<CommandSourceStack> context) {
-        if (ConfigManager.loadConfig(context.getSource().registryAccess())) {
+        if (ConfigManager.loadConfig(context.getSource().holderLookups())) {
             context.getSource().sendSuccess(() -> Component.literal("Reloaded config!"), false);
         } else {
             context.getSource().sendFailure(Component.literal("Error occurred while reloading config!").withStyle(ChatFormatting.RED));

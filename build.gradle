@@ -60,18 +60,17 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
 
-	implementation include("eu.pb4:sgui:2.2.0+26.3")
-	implementation include("eu.pb4:placeholder-api:3.2.0+26.3")
+	implementation include("eu.pb4:sgui:2.3.0+26.4")
+	implementation include("eu.pb4:placeholder-api:3.3.0+26.4")
 	implementation include('xyz.nucleoid:server-translations-api:3.2.0+26.3')
-	implementation 'eu.pb4:polymer-core:0.18.0+26.3-rc-1'
-	implementation 'eu.pb4:polymer-resource-pack:0.18.0+26.3-rc-1'
-	implementation 'eu.pb4:polymer-virtual-entity:0.18.0+26.3-rc-1'
+	implementation 'eu.pb4:polymer-core:0.19.0+26.4-rc-1'
+	implementation 'eu.pb4:polymer-resource-pack:0.19.0+26.4-rc-1'
+	implementation 'eu.pb4:polymer-virtual-entity:0.19.0+26.4-rc-1'
 	implementation include('eu.pb4:predicate-api:0.10.0+26.3')
 	implementation include("eu.pb4:common-protection-api:2.0.0")
 
 	//compileOnly "dev.emi:trinkets:3.10.0"
 	compileOnly "eu.pb4:trinkets:4.1.0+26.2"
-	compileOnly "me.lucko:fabric-permissions-api:0.7.0"
 	//compileOnly "maven.modrinth:inventorio:1.10.3+1.20.2"
 	//compileOnly "io.wispforest:accessories-fabric:1.4.0-beta+1.21.10"
 
