@@ -153,7 +153,7 @@ There are few other data types:
           "z1": -100,
           "x2": 100,
           "y2": 500,
-          "z2": 100,
+          "z2": 100
         }
       ]
     },
