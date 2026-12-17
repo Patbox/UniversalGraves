@@ -31,10 +31,10 @@
   "depends": {
     "fabricloader": ">=0.18.0",
     "fabric-api": "*",
-    "polymer-core": "*",
+    "polymer-core": ">=0.19.1",
     "polymer-resource-pack": "*",
     "polymer-virtual-entity": "*",
-    "minecraft": ">=26.2-",
-    "java": ">=21"
+    "minecraft": ">=26.4-",
+    "java": ">=25"
   }
 }

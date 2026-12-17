@@ -1,6 +1,7 @@
 package eu.pb4.graves.registry;
 
 import eu.pb4.graves.config.ConfigManager;
+import eu.pb4.polymer.core.api.other.PolymerGameRule;
 import net.fabricmc.fabric.api.gamerule.v1.GameRuleBuilder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -16,7 +17,9 @@ public class GraveGameRules {
 
 
     private static <T> GameRule<T> register(Identifier identifier, GameRuleBuilder<T> t) {
-        return Registry.register(BuiltInRegistries.GAME_RULE, identifier, t.build());
+        var rule = Registry.register(BuiltInRegistries.GAME_RULE, identifier, t.build());
+        PolymerGameRule.registerOverlay(rule);
+        return rule;
     }
 
     public static int getProtectionTime(MinecraftServer server) {
